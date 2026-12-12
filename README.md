@@ -31,7 +31,7 @@ data/       station master list and data sources
 Open each notebook in Google Colab with the Drive layout in `data/README.md`. NB2 and NB4 download CERES and IMERG with `earthaccess` and ask for an Earthdata login. Each notebook prints check lines (for example, NB4 reproduces NB1 station pairs exactly).
 
 ## Data
-- **WRF output** (24 post-processed NetCDF files, `WRF_Heatwave_HourlyN.nc`, about 101 MB each): Zenodo, DOI to be added.
+- **WRF output** (24 post-processed NetCDF files, `WRF_Heatwave_HourlyN.nc`, about 101 MB each): available from the corresponding author on reasonable request.
 - **BMD station observations**: available from the Bangladesh Meteorological Department on request; not included here.
 - **IMERG** (GPM_3IMERGDF V07, https://doi.org/10.5067/GPM/IMERGDF/DAY/07) and **CERES** SYN1deg-Day and SYN1deg-1Hour Edition 4B
   (https://doi.org/10.5067/TERRA-AQUA-NOAA20/CERES/SYN1DEGDAY_L3.004B, https://doi.org/10.5067/TERRA-AQUA-NOAA20/CERES/SYN1DEG-1HOUR_L3.004B)
@@ -39,7 +39,7 @@ Open each notebook in Google Colab with the Drive layout in `data/README.md`. NB
 - Drive layout and other sources: `data/README.md`.
 
 ## Citation
-doi: 10.5281/zenodo.25120898
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25120898 (v1.0.0). See `CITATION.cff` for the full citation.
 
 ## Requirements
 WRF-ARW v4.7.1, WPS v4.6.0, NCL (conda-forge `ncl`); Python 3 with numpy, pandas, scipy, netCDF4, matplotlib, cartopy, earthaccess, pyhdf (installed by the notebooks).
