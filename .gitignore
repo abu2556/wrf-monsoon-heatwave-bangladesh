@@ -1,0 +1,8 @@
+*.nc
+wrfout_d01_*
+met_em.*
+rsl.*
+*.grib2
+*pgrb2*
+__pycache__/
+.ipynb_checkpoints/

@@ -1,53 +1,54 @@
-# WRF cumulus schemes in two monsoon-season heatwaves over Bangladesh — analysis code
+# WRF cumulus schemes in four monsoon-season heatwaves over Bangladesh: configuration and analysis code
 
-Analysis notebooks for the study of six WRF-ARW v4.7.1 cumulus schemes in two monsoon-season heatwaves over Bangladesh
-(24–26 June and 26–28 July 2024), evaluated against BMD stations, IMERG rainfall and CERES surface shortwave radiation.
+Code and configuration for:
 
-All notebooks run in Google Colab and read their inputs from Google Drive.
+> Awal R, Mojumder MAB, Bithi AJ, Tasnim J, Chaki S, Sen A. *Compensating errors behind the best-performing cumulus scheme in WRF simulations of monsoon-season heatwaves over Bangladesh.* Submitted to Meteorology and Atmospheric Physics.
 
-## Notebooks (run in this order)
+Six WRF-ARW v4.7.1 cumulus schemes are run for four heatwaves (30 Jul-1 Aug 2023, 24-26 Jun 2024, 26-28 Jul 2024, 19-21 Sep 2024) and evaluated against BMD stations, CERES surface shortwave radiation and IMERG rainfall.
 
-| Notebook | What it does |
-|---|---|
-| `NB0_refine_BMD_station_data` | Refines and quality-controls the BMD station data of the two events. The July files are rebuilt from the raw files and must match the files of the earlier July evaluation before the June files are written. |
-| `NB1_two_event_evaluation` | Station evaluation of the 12 runs (Tmax, 3-hourly temperature, RH, rainfall); model values by bicubic interpolation; station-block bootstrap; surface energy budget. Reproduces the published July evaluation with nearest-grid-point values before computing new results. |
-| `NB2_IMERG_and_daily_CERES` | IMERG Final daily V07 rainfall and CERES SYN1deg-Day Edition 4B surface shortwave (daily means). Needs a NASA Earthdata login. |
-| `NB3_figures` | Publication figures (EPS charts, 600-dpi TIFF maps, PNG previews). Needs NB1, NB2 and NB4 outputs. |
-| `NB4_interpolation_bias_hourly_CERES` | Comparison of four interpolation methods (nearest, bilinear, inverse-distance, bicubic) under a rule fixed in advance; bias decomposition and leave-one-event-out bias correction; hourly comparison with CERES SYN1deg-1Hour Edition 4B after first-order conservative remapping. Needs a NASA Earthdata login. |
+| Exp | File | cu_physics | Scheme |
+|---|---|---|---|
+| 1 | WRF_Heatwave_Hourly1.nc | 1 | Kain-Fritsch (KF) |
+| 2 | WRF_Heatwave_Hourly2.nc | 2 | Betts-Miller-Janjic (BMJ) |
+| 3 | WRF_Heatwave_Hourly3.nc | 3 | Grell-Freitas (GF) |
+| 4 | WRF_Heatwave_Hourly4.nc | 10 | KF with cumulus potential (KF-CuP) |
+| 5 | WRF_Heatwave_Hourly5.nc | 11 | Multi-scale KF (MSKF) |
+| 6 | WRF_Heatwave_Hourly6.nc | 14 | KIAPS SAS (KSAS) |
 
-## Expected folder layout in Google Drive (`/content/drive/MyDrive`)
-
+## Contents
 ```
-event_2024_06/                     June event
-    *WRF_Heatwave_Hourly1.nc … 6.nc  post-processed WRF output (Exp1 KF, Exp2 BMJ, Exp3 GF, Exp4 KF-CuP, Exp5 MSKF, Exp6 KSAS)
-    raw BMD files (for NB0) and observed_event_*_fixed.csv (written by NB0)
-event_2024_07/                     July event
-    *WRF_Heatwave_Hourly1.nc … 6.nc
-    observed_event_*_fixed.csv
-    bmd_station_master_list.csv
-    …/bgd_boundary.geojson         Bangladesh outline
-paper_MAP/NB1 … NB4/               outputs (created by the notebooks)
+wrf/        namelists per event, GFS download, run script for the six schemes, NCL post-processing
+notebooks/  Google Colab notebooks, run in this order:
+            NB0  BMD raw files -> station observation files per event
+            NB1  station verification (Tmax, 3-hourly T, RH, rain), bootstrap, regional, diurnal
+            NB2  IMERG and CERES (daily) comparison
+            NB4  interpolation test, bias decomposition, hourly CERES, sunshine + rain regression
+            NB3  publication figures (Figs 1-10)
+data/       station master list and data sources
 ```
 
-The six experiments differ only in `cu_physics` (1, 2, 3, 10, 11, 14); file `WRF_Heatwave_HourlyN.nc` is experiment N in both events.
+## Running the analysis
+Open each notebook in Google Colab with the Drive layout in `data/README.md`. NB2 and NB4 download CERES and IMERG with `earthaccess` and ask for an Earthdata login. Each notebook prints check lines (for example, NB4 reproduces NB1 station pairs exactly).
 
 ## Data
-
-- **WRF output** (12 post-processed NetCDF files, about 1.2 GB): Zenodo, DOI to be added.
+- **WRF output** (24 post-processed NetCDF files, `WRF_Heatwave_HourlyN.nc`, about 101 MB each): Zenodo, DOI to be added.
 - **BMD station observations**: available from the Bangladesh Meteorological Department on request; not included here.
 - **IMERG** (GPM_3IMERGDF V07, https://doi.org/10.5067/GPM/IMERGDF/DAY/07) and **CERES** SYN1deg-Day and SYN1deg-1Hour Edition 4B
   (https://doi.org/10.5067/TERRA-AQUA-NOAA20/CERES/SYN1DEGDAY_L3.004B, https://doi.org/10.5067/TERRA-AQUA-NOAA20/CERES/SYN1DEG-1HOUR_L3.004B)
   are downloaded by NB2 and NB4 from NASA Earthdata (free account needed).
-
-## Use of artificial intelligence
-
-The analysis code was developed with the help of an AI assistant, Claude Opus 5.5 (Anthropic). The authors ran all the code,
-checked its output, including the exact reproduction of the published July evaluation by NB1, and take full responsibility for it.
+- Drive layout and other sources: `data/README.md`.
 
 ## Citation
+See `CITATION.cff`. The Zenodo DOI of this repository will be added after its first release.
 
-See `CITATION.cff`. The Zenodo DOI of this repository will be added on its first release.
+## Requirements
+WRF-ARW v4.7.1, WPS v4.6.0, NCL (conda-forge `ncl`); Python 3 with numpy, pandas, scipy, netCDF4, matplotlib, cartopy, earthaccess, pyhdf (installed by the notebooks).
+
+## Use of artificial intelligence
+The analysis code was developed with the help of an AI assistant, Claude Opus 5.5 (Anthropic). The authors ran all the code, checked its output, including the exact reproduction of the earlier July 2024 evaluation by NB1, and take full responsibility for it.
+
+## Contact
+Md Abu Basir Mojumder, Department of Meteorology, University of Dhaka (abubaser-2-2021012705@met.du.ac.bd)
 
 ## Licence
-
-MIT (see `LICENSE`).
+MIT (see `LICENSE`). BMD station data are not included and remain subject to BMD's terms.

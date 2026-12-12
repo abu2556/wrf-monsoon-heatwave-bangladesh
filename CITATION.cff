@@ -1,11 +1,26 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "WRF cumulus schemes in two monsoon-season heatwaves over Bangladesh: analysis code"
-# TODO before the first release: replace the author entry below with the agreed author list and order.
-authors:
-  - family-names: "TO-BE-AGREED"
-    given-names: "Author list"
-version: "1.0.0"
+title: "WRF cumulus schemes in four monsoon-season heatwaves over Bangladesh: configuration and analysis code"
+version: 1.0.0
+date-released: 2026-12-12
 license: MIT
-date-released: "2026-12-31"
-# doi: add the Zenodo DOI after the first release
+repository-code: "https://github.com/abu2556/wrf-monsoon-heatwave-bangladesh"
+authors:
+  - family-names: Awal
+    given-names: Rabiul
+    affiliation: "Department of Meteorology, University of Dhaka"
+  - family-names: Mojumder
+    given-names: Md Abu Basir
+    affiliation: "Department of Meteorology, University of Dhaka"
+  - family-names: Bithi
+    given-names: Afruza Jannat
+    affiliation: "Department of Meteorology, University of Dhaka"
+  - family-names: Tasnim
+    given-names: Jarin
+    affiliation: "Department of Meteorology, University of Dhaka"
+  - family-names: Chaki
+    given-names: Shuchi
+    affiliation: "Department of Applied Mathematics, University of Dhaka"
+  - family-names: Sen
+    given-names: Arnob
+    affiliation: "Department of Meteorology, University of Dhaka"

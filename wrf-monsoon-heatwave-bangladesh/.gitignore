@@ -1,9 +1,0 @@
-# keep data out of the repository
-*.nc
-*.csv
-*.xls
-*.npz
-*.tif
-*.eps
-.ipynb_checkpoints/
-__pycache__/
