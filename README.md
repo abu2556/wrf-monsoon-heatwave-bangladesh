@@ -39,7 +39,7 @@ Open each notebook in Google Colab with the Drive layout in `data/README.md`. NB
 - Drive layout and other sources: `data/README.md`.
 
 ## Citation
-See `CITATION.cff`. The Zenodo DOI of this repository will be added after its first release.
+doi: 10.5281/zenodo.25120898
 
 ## Requirements
 WRF-ARW v4.7.1, WPS v4.6.0, NCL (conda-forge `ncl`); Python 3 with numpy, pandas, scipy, netCDF4, matplotlib, cartopy, earthaccess, pyhdf (installed by the notebooks).
