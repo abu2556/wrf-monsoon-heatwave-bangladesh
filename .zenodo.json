@@ -1,42 +1,18 @@
 {
-  "title": "WRF cumulus schemes in four monsoon-season heatwaves over Bangladesh: configuration and analysis code",
+  "title": "WRF cumulus parameterization in four monsoon-season heatwaves over Bangladesh: configuration and analysis code",
   "upload_type": "software",
-  "description": "WRF-ARW v4.7.1 namelists and run scripts, NCL post-processing and Google Colab notebooks (NB0-NB4) for the evaluation of six cumulus schemes in four monsoon-season heatwaves over Bangladesh (30 Jul-1 Aug 2023, 24-26 Jun 2024, 26-28 Jul 2024, 19-21 Sep 2024) against BMD stations, IMERG rainfall and CERES SYN1deg surface shortwave radiation.",
+  "description": "WRF-ARW v4.7.1 namelists and run script, NCL post-processing and Google Colab notebooks (NB0-NB4) for the evaluation of eight WRF configurations (seven cumulus schemes: KF, BMJ, GF, KF-CuP, MSKF, KSAS and Tiedtke, and one run without a cumulus scheme) in four monsoon-season heatwaves over Bangladesh (30 Jul-1 Aug 2023, 24-26 Jun 2024, 26-28 Jul 2024, 19-21 Sep 2024), 32 runs in all, against BMD stations, CERES SYN1deg surface shortwave radiation, IMERG rainfall and BMD rain gauges. Matches the manuscript submitted to Natural Hazards Research.",
   "creators": [
-    {
-      "name": "Awal, Rabiul",
-      "affiliation": "Department of Meteorology, University of Dhaka"
-    },
-    {
-      "name": "Mojumder, Md Abu Basir",
-      "affiliation": "Department of Meteorology, University of Dhaka"
-    },
-    {
-      "name": "Bithi, Afruza Jannat",
-      "affiliation": "Department of Meteorology, University of Dhaka"
-    },
-    {
-      "name": "Tasnim, Jarin",
-      "affiliation": "Department of Meteorology, University of Dhaka"
-    },
-    {
-      "name": "Chaki, Shuchi",
-      "affiliation": "Department of Applied Mathematics, University of Dhaka"
-    },
-    {
-      "name": "Sen, Arnob",
-      "affiliation": "Department of Meteorology, University of Dhaka"
-    }
+    {"name": "Awal, Rabiul", "affiliation": "Department of Meteorology, University of Dhaka"},
+    {"name": "Mojumder, Md Abu Basir", "affiliation": "Department of Meteorology, University of Dhaka", "orcid": "0009-0004-2929-3510"},
+    {"name": "Bithi, Afruza Jannat", "affiliation": "Department of Meteorology, University of Dhaka"},
+    {"name": "Das, Pronab", "affiliation": "Department of Meteorology, University of Dhaka"},
+    {"name": "Chaki, Shuchi", "affiliation": "Department of Applied Mathematics, University of Dhaka"},
+    {"name": "Tasnim, Jarin", "affiliation": "Department of Meteorology, University of Dhaka"},
+    {"name": "Sen, Arnob Kumar", "affiliation": "Department of Meteorology, University of Dhaka"}
   ],
-  "keywords": [
-    "heatwave",
-    "WRF",
-    "cumulus parameterization",
-    "CERES",
-    "Bangladesh",
-    "compensating errors"
-  ],
+  "keywords": ["heatwave", "WRF", "cumulus parameterization", "CERES", "IMERG", "Bangladesh", "compensating errors"],
   "license": "MIT",
   "access_right": "open",
-  "version": "1.0.0"
+  "version": "2.0.1"
 }
