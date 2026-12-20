@@ -44,7 +44,7 @@ Open each notebook in Google Colab with the Drive layout in `data/README.md`. NB
 - Drive layout and other sources: `data/README.md`.
 
 ## Citation
-Each release is archived on Zenodo; the Zenodo record https://doi.org/10.5281/zenodo.25120898 lists all versions. Version 2.0.0 matches the manuscript submitted to Natural Hazards Research. See `CITATION.cff` for the full citation.
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25120897 (all versions; resolves to the latest). Version 2.0.1 (https://doi.org/10.5281/zenodo.25452693) matches the manuscript submitted to Natural Hazards Research. See `CITATION.cff` for the full citation.
 
 ## Requirements
 WRF-ARW v4.7.1, WPS v4.6.0, NCL (conda-forge `ncl`); Python 3 with numpy, pandas, scipy, netCDF4, matplotlib, cartopy, earthaccess, pyhdf (installed by the notebooks).
