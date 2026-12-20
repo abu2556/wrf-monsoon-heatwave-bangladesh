@@ -1,4 +1,6 @@
 # Changelog
+## v2.0.1 (2026-12-20)
+Same code as v2.0.0; corrected release (Zenodo metadata file updated, stray folders removed).
 
 ## v2.0.0 (2026-12-20)
 Matches the manuscript submitted to Natural Hazards Research.
