@@ -12,9 +12,9 @@
 ## Google Drive layout expected by the notebooks
 ```
 MyDrive/
-  JulAug2023/  WRF_Heatwave_Hourly1-6.nc  + observed_event_*_fixed.csv (written by NB0)
-  Jarin/       WRF_Heatwave_Hourly1-6.nc  + raw BMD files + observed files     (24-26 Jun 2024)
-  bithi/       WRF_Heatwave_Hourly1-6.nc  + bmd_station_master_list.csv, bgd_boundary.geojson (26-28 Jul 2024)
-  Sep2024/     WRF_Heatwave_Hourly1-6.nc  + observed files                    (19-21 Sep 2024)
-  paper_MAP/   NB1, NB2, NB4, NB3 output folders (created by the notebooks)
+  JulAug2023/  WRF_Heatwave_Hourly1-8.nc  + observed_event_*_fixed.csv (written by NB0)
+  Jarin/       WRF_Heatwave_Hourly1-8.nc  + raw BMD files + observed files     (24-26 Jun 2024)
+  bithi/       WRF_Heatwave_Hourly1-8.nc  + bmd_station_master_list.csv, bgd_boundary.geojson (26-28 Jul 2024)
+  Sep2024/     WRF_Heatwave_Hourly1-8.nc  + observed files                    (19-21 Sep 2024)
+  paper_MAP8/  NB1, NB2, NB4, NB3 output folders (created by the notebooks)
 ```

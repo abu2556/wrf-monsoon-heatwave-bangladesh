@@ -1,0 +1,49 @@
+Station,Division,WMO_ID,lat,lon,Source,name_in_T3h,name_in_Tmax,name_in_RH3h,old_lat_T3h,old_lon_T3h,shift_km_T3h,old_lat_Tmax,old_lon_Tmax,shift_km_Tmax,old_lat_RH3h,old_lon_RH3h,shift_km_RH3h,in_3hourly_T_file
+Barishal,Barishal,41950.0,22.75,90.37,RAH+BAMIS,Barisal,Barishal,Barishal,22.75,90.333,3.8,22.75,90.37,0.0,22.75,90.37,0.0,True
+Bhola,Barishal,41951.0,22.68,90.65,MET+RAH+BAMIS,Bhola,Bhola,Bhola,22.683,90.65,0.3,22.68,90.65,0.0,22.68,90.65,0.0,True
+Khepupara,Barishal,41984.0,21.98,90.23,MET+RAH+BAMIS,Khepupara,Khepupara,Khepupara,21.983,90.233,0.5,21.98,90.23,0.0,21.98,90.23,0.0,True
+Patuakhali,Barishal,41960.0,22.33,90.33,MET+RAH+BAMIS,Patuakhali,Patuakhali,Patuakhali,22.333,90.333,0.5,22.35,90.33,2.2,22.35,90.33,2.2,True
+Ambagan(Ctg),Chattogram,41977.0,22.35,91.82,MET+RAH,Ambagan(Ctg),Ambagan(CTG),Ambagan(CTG),22.35,91.817,0.3,22.36,91.83,1.5,22.36,91.83,1.5,True
+Chandpur,Chattogram,41941.0,23.27,90.7,RAH+BAMIS,Chandpur,Chandpur,Chandpur,23.267,90.7,0.3,23.23,90.65,6.8,23.23,90.65,6.8,True
+Chattogram,Chattogram,41978.0,22.22,91.8,MET only,Chittagong,Chattogram,Chattogram,22.267,91.817,5.5,22.35,91.8,14.5,22.35,91.8,14.5,True
+Coxs Bazar,Chattogram,41992.0,21.45,91.97,MET+BAMIS,Cox's Bazar,CoxsBazar,CoxsBazar,21.433,91.933,4.3,21.45,91.97,0.0,21.45,91.97,0.0,True
+Cumilla,Chattogram,41933.0,23.43,91.18,MET+RAH+BAMIS,Comilla,Comilla,Comilla,23.433,91.183,0.5,23.43,91.18,0.0,23.43,91.18,0.0,True
+Feni,Chattogram,41943.0,23.03,91.42,MET+RAH+BAMIS,Feni,Feni,Feni,23.033,91.417,0.5,23.02,91.4,2.3,23.02,91.4,2.3,True
+Hatiya,Chattogram,41963.0,22.45,91.1,MET (sources disagree),Hatiya,Hatiya,Hatiya,22.433,91.1,1.9,22.43,91.1,2.2,22.43,91.1,2.2,True
+Kutubdia,Chattogram,41989.0,21.82,91.85,MET+RAH+BAMIS,Kutubdia,Kutubdia,Kutubdia,21.817,91.85,0.3,21.82,91.85,0.0,21.82,91.85,0.0,True
+Maijdee Court,Chattogram,41953.0,22.87,91.1,MET+RAH+BAMIS,M.court,M_court,M_court,22.867,91.1,0.3,22.87,91.1,0.0,22.87,91.1,0.0,True
+Rangamati,Chattogram,41966.0,22.53,92.2,RAH+BAMIS,Rangamati,Rangamati,Rangamati,22.533,92.2,0.3,22.65,92.2,13.3,22.65,92.2,13.3,True
+Sandwip,Chattogram,41964.0,22.48,91.43,MET+BAMIS,Sandwip,Sandwip,Sandwip,22.483,91.433,0.5,22.48,91.43,0.0,22.48,91.43,0.0,True
+Sitakunda,Chattogram,41965.0,22.58,91.7,RAH+BAMIS,Sitakunda,Sitakunda,Sitakunda,23.583,91.7,111.5,22.52,91.67,7.3,22.52,91.67,7.3,True
+Teknaf,Chattogram,41998.0,20.87,92.3,MET+RAH+BAMIS,Teknaf,Teknaf,Teknaf,20.867,92.3,0.3,20.87,92.3,0.0,20.87,92.3,0.0,True
+Dhaka,Dhaka,41923.0,23.77,90.38,RAH+BAMIS,Dhaka,Dhaka,Dhaka,23.767,90.383,0.5,23.78,90.38,1.1,23.78,90.38,1.1,True
+Faridpur,Dhaka,41929.0,23.6,89.85,MET+RAH+BAMIS,Faridpur,Faridpur,Faridpur,23.6,89.85,0.0,23.6,89.83,2.0,23.6,89.83,2.0,True
+Gopalganj,Dhaka,,23.02,89.84,BAMIS only,Gopalgonj,Gopalganj,Gopalganj,23.033,89.833,1.6,23.01,89.83,1.5,23.01,89.83,1.5,True
+Madaripur,Dhaka,41939.0,23.17,90.18,MET+RAH+BAMIS,Madaripur,Madaripur,Madaripur,23.167,90.183,0.5,23.16,90.19,1.5,23.16,90.19,1.5,True
+Manikganj,Dhaka,,23.86,90.0,not found in official lists (user value kept),,Manikganj,Manikganj,,,,23.86,90.0,0.0,23.86,90.0,0.0,False
+Narayanganj,Dhaka,,23.62,90.5,not found in official lists (user value kept),,Narayanganj,Narayanganj,,,,23.62,90.5,0.0,23.62,90.5,0.0,False
+Nikli,Dhaka,,24.33,90.94,BAMIS only,,Nikli,Nikli,,,,24.35,90.8,14.4,24.35,90.8,14.4,False
+Tangail,Dhaka,41909.0,24.25,89.93,MET+RAH+BAMIS,Tangail,Tangail,Tangail,24.25,89.917,1.3,24.25,89.92,1.0,24.25,89.92,1.0,True
+Chuadanga,Khulna,41926.0,23.65,88.82,MET+RAH+BAMIS,chuadanga,Chuadanga,Chuadanga,23.65,88.867,4.8,23.64,88.86,4.2,23.64,88.86,4.2,True
+Jashore,Khulna,41936.0,23.18,89.17,RAH+BAMIS,Jessore,Jessore,Jessore,23.183,89.167,0.5,23.17,89.21,4.2,23.17,89.21,4.2,True
+Khulna,Khulna,41947.0,22.78,89.53,MET+RAH+BAMIS,Khulna,Khulna,Khulna,22.783,89.533,0.5,22.82,89.55,4.9,22.82,89.55,4.9,True
+Koyra,Khulna,,22.11,89.1,BAMIS only,,Koyra,Koyra,,,,22.42,89.25,37.8,22.42,89.25,37.8,False
+Kumarkhali,Khulna,,23.92,89.23,BAMIS only,Kumarkhali,Kumarkhali,Kumarkhali,23.867,89.25,6.2,23.85,89.24,7.8,23.85,89.24,7.8,True
+Mongla,Khulna,41958.0,22.47,89.6,MET+BAMIS,Mongla,Mongla,Mongla,22.333,89.6,15.2,22.48,89.6,1.1,22.48,89.6,1.1,True
+Satkhira,Khulna,41946.0,22.72,89.08,MET+RAH+BAMIS,Satkhira,Satkhira,Satkhira,22.717,89.083,0.5,22.72,89.07,1.0,22.72,89.07,1.0,True
+Mymensingh,Mymensingh,41886.0,24.72,90.43,RAH+BAMIS,Mymensingh,Mymensingh,Mymensingh,24.717,90.433,0.5,24.75,90.43,3.3,24.75,90.43,3.3,True
+Netrokona,Mymensingh,,24.89,90.73,BAMIS only,Natrakona,Natrokona,Natrokona,24.9,90.733,1.2,24.87,90.72,2.4,24.87,90.72,2.4,True
+Badalgachhi,Rajshahi,,24.97,88.92,BAMIS only,,Badalgachi,Badalgachi,,,,25.05,88.98,10.8,25.05,88.98,10.8,False
+Baghabari,Rajshahi,,24.14,89.58,BAMIS only,,Bagabari,Bagabari,,,,24.13,89.65,7.2,24.13,89.65,7.2,False
+Bogura,Rajshahi,41883.0,24.85,89.37,MET+RAH+BAMIS,Bogra,Bogra,Bogra,24.85,89.367,0.3,24.85,89.37,0.0,24.85,89.37,0.0,True
+Ishurdi,Rajshahi,41907.0,24.13,89.05,RAH+BAMIS,Ishurdi,Ishurdi,Ishurdi,24.133,89.05,0.3,24.13,89.05,0.0,24.13,89.05,0.0,True
+Rajshahi,Rajshahi,41895.0,24.37,88.7,MET+RAH+BAMIS,Rajshahi,Rajshahi,Rajshahi,24.367,88.7,0.3,24.37,88.6,10.1,24.37,88.6,10.1,True
+Tarash,Rajshahi,,24.44,89.37,BAMIS only,Tarash,Tarash,Tarash,24.933,89.383,54.8,24.52,89.37,8.9,24.52,89.37,8.9,True
+Dimla,Rangpur,,26.15,88.92,BAMIS only,Dimla,Dimla,Dimla,26.15,88.933,1.3,26.15,88.95,3.0,26.15,88.95,3.0,True
+Dinajpur,Rangpur,41863.0,25.65,88.68,MET+RAH,Dinajpur,Dinajpur,Dinajpur,25.65,88.683,0.3,25.65,88.68,0.0,25.65,88.68,0.0,True
+Rajarhat,Rangpur,,25.8,89.54,BAMIS only,Rajarhat,Rajarhat,Rajarhat,25.85,89.533,5.6,25.63,89.3,30.6,25.63,89.3,30.6,True
+Rangpur,Rangpur,41859.0,25.73,89.23,RAH+BAMIS,,Rangpur,Rangpur,,,,25.73,89.25,2.0,25.73,89.25,2.0,False
+Saidpur,Rangpur,41858.0,25.75,88.92,MET+RAH+BAMIS,sydpur,Saidpur,Saidpur,25.783,88.883,5.2,25.78,88.9,3.9,25.78,88.9,3.9,True
+Tetulia,Rangpur,,26.49,88.47,BAMIS only,Tetulia,Tetulia,Tetulia,26.5,88.35,12.0,26.5,88.42,5.1,26.5,88.42,5.1,True
+Srimangal,Sylhet,41915.0,24.3,91.73,MET+RAH+BAMIS,Srimangal,Srimongal,Srimongal,24.3,91.733,0.3,24.31,91.73,1.1,24.31,91.73,1.1,True
+Sylhet,Sylhet,41891.0,24.9,91.88,MET+RAH+BAMIS,Sylhet,Sylhet,Sylhet,24.9,91.883,0.3,24.9,91.88,0.0,24.9,91.88,0.0,True
