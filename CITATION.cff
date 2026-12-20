@@ -4,6 +4,7 @@ title: "WRF cumulus parameterization in four monsoon-season heatwaves over Bangl
 version: 2.0.1
 date-released: 2026-12-20
 license: MIT
+doi: 10.5281/zenodo.25120897
 repository-code: "https://github.com/abu2556/wrf-monsoon-heatwave-bangladesh"
 keywords:
   - heatwave
